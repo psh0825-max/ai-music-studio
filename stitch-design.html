@@ -1,0 +1,680 @@
+﻿<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary-fixed-dim": "#a67aff",
+            "outline-variant": "#474754",
+            "tertiary-fixed-dim": "#f77c9e",
+            "error-container": "#a70138",
+            "on-surface-variant": "#aba9b9",
+            "surface": "#0d0d18",
+            "surface-tint": "#bd9dff",
+            "on-primary-container": "#2e006c",
+            "on-background": "#e9e6f7",
+            "tertiary-dim": "#f17799",
+            "error-dim": "#d73357",
+            "on-error-container": "#ffb2b9",
+            "error": "#ff6e84",
+            "on-tertiary-fixed": "#380016",
+            "on-secondary": "#460027",
+            "primary-dim": "#8a4cfc",
+            "on-primary-fixed": "#000000",
+            "on-tertiary": "#6a0a31",
+            "secondary-fixed-dim": "#ffaccb",
+            "surface-bright": "#2b2a3c",
+            "primary-fixed": "#b28cff",
+            "on-secondary-container": "#ffe5ec",
+            "on-secondary-fixed-variant": "#9e005e",
+            "tertiary-container": "#fe81a4",
+            "tertiary": "#ff97b2",
+            "surface-container": "#181826",
+            "secondary-dim": "#ff67ad",
+            "on-secondary-fixed": "#6b003e",
+            "surface-container-low": "#12121e",
+            "tertiary-fixed": "#ff8eac",
+            "surface-variant": "#242434",
+            "on-tertiary-fixed-variant": "#711036",
+            "secondary-container": "#aa0266",
+            "inverse-surface": "#fcf8ff",
+            "on-primary": "#3c0089",
+            "surface-dim": "#0d0d18",
+            "surface-container-lowest": "#000000",
+            "inverse-primary": "#742fe5",
+            "primary-container": "#b28cff",
+            "outline": "#757482",
+            "surface-container-highest": "#242434",
+            "secondary-fixed": "#ffc1d6",
+            "on-surface": "#e9e6f7",
+            "on-error": "#490013",
+            "inverse-on-surface": "#555461",
+            "surface-container-high": "#1e1e2d",
+            "on-primary-fixed-variant": "#390083",
+            "background": "#0d0d18",
+            "on-tertiary-container": "#5a0027",
+            "primary": "#bd9dff",
+            "secondary": "#ff67ad"
+          },
+          fontFamily: {
+            "headline": ["Space Grotesk"],
+            "body": ["Manrope"],
+            "label": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .neon-glow-primary {
+      box-shadow: 0 0 20px rgba(189, 157, 255, 0.3);
+    }
+    .glass-panel {
+      background: rgba(24, 24, 38, 0.6);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#12121e]/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full shadow-[0_0_20px_rgba(189,157,255,0.1)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#bd9dff] text-2xl">graphic_eq</span>
+<h1 class="font-['Space_Grotesk'] font-bold tracking-tight text-xl font-black text-[#e9e6f7] tracking-tighter">Songbit</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-surface-variant/50 px-4 py-1.5 rounded-full border border-primary/10">
+<span class="font-label text-sm font-bold text-[#bd9dff]">Credits: 20</span>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Hero Title Section -->
+<div class="mb-10 relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-primary/10 rounded-full blur-[80px]"></div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight mb-4">Compose your <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Masterpiece</span></h2>
+<p class="text-on-surface-variant font-body text-lg max-w-xl">Transform your ideas into studio-quality tracks using advanced AI synthesis.</p>
+</div>
+<!-- Creation Form -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Left Column: Lyrics & Description -->
+<div class="md:col-span-7 space-y-8">
+<div class="glass-panel p-6 rounded-xl border border-outline-variant/20 space-y-4">
+<div class="flex justify-between items-center">
+<label class="font-headline font-semibold text-sm uppercase tracking-wider text-primary">Lyrics or Prompt</label>
+<span class="text-xs text-on-surface-variant">Max 1000 characters</span>
+</div>
+<textarea class="w-full h-64 bg-surface-container-low border-b-2 border-primary/20 focus:border-primary focus:ring-0 rounded-t-lg p-4 text-on-surface placeholder:text-on-surface-variant/50 transition-all resize-none font-body leading-relaxed" placeholder="Enter your lyrics or describe the song's story..."></textarea>
+</div>
+<div class="glass-panel p-6 rounded-xl border border-outline-variant/20 space-y-6">
+<label class="font-headline font-semibold text-sm uppercase tracking-wider text-primary">Voice Signature</label>
+<div class="flex bg-surface-container-low p-1 rounded-xl">
+<button class="flex-1 py-3 rounded-lg text-sm font-bold transition-all bg-primary text-on-primary shadow-lg">Male</button>
+<button class="flex-1 py-3 rounded-lg text-sm font-bold transition-all text-on-surface-variant hover:text-on-surface">Female</button>
+<button class="flex-1 py-3 rounded-lg text-sm font-bold transition-all text-on-surface-variant hover:text-on-surface">Duet</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Settings -->
+<div class="md:col-span-5 space-y-8">
+<!-- Genre Selector -->
+<div class="glass-panel p-6 rounded-xl border border-outline-variant/20 space-y-4">
+<label class="font-headline font-semibold text-sm uppercase tracking-wider text-primary">Genre</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-primary bg-primary/10 text-primary transition-all">Pop</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">Rock</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">Hip-hop</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">Jazz</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">R&amp;B</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">Classical</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">EDM</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 transition-all">Ballad</button>
+</div>
+</div>
+<!-- Mood Selector -->
+<div class="glass-panel p-6 rounded-xl border border-outline-variant/20 space-y-4">
+<label class="font-headline font-semibold text-sm uppercase tracking-wider text-primary">Vibe &amp; Mood</label>
+<div class="grid grid-cols-5 gap-3">
+<button class="flex flex-col items-center gap-2 p-2 rounded-xl transition-all group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary/20 group-hover:text-primary transition-all">
+<span class="material-symbols-outlined">sentiment_very_satisfied</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Happy</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-2 rounded-xl transition-all group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary/20 group-hover:text-primary transition-all">
+<span class="material-symbols-outlined">sentiment_dissatisfied</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Sad</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-2 rounded-xl transition-all group">
+<div class="w-12 h-12 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center text-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="text-[10px] font-bold text-primary uppercase">Energetic</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-2 rounded-xl transition-all group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary/20 group-hover:text-primary transition-all">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Calm</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-2 rounded-xl transition-all group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary/20 group-hover:text-primary transition-all">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Romantic</span>
+</button>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="pt-4">
+<button class="w-full group relative overflow-hidden bg-gradient-to-r from-primary-dim to-secondary-dim p-[2px] rounded-xl shadow-[0_0_24px_rgba(138,76,252,0.3)] hover:scale-[1.02] active:scale-[0.98] transition-all">
+<div class="w-full h-full bg-surface-container-highest/10 backdrop-blur-md rounded-[10px] flex items-center justify-center py-5 px-6 gap-3">
+<span class="material-symbols-outlined text-on-surface" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-headline font-bold text-lg text-on-surface tracking-wide">Generate Song</span>
+</div>
+</button>
+<p class="text-center text-[10px] text-on-surface-variant uppercase tracking-widest mt-4 opacity-60">Consumes 1 Credit per generation</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-[#181826]/60 backdrop-blur-20px flex justify-around items-center px-4 pb-safe z-50 rounded-t-2xl border-t border-[#bd9dff]/15 shadow-[0_-4px_24px_rgba(138,76,252,0.15)]">
+<div class="flex flex-col items-center justify-center text-[#bd9dff] drop-shadow-[0_0_8px_rgba(189,157,255,0.8)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide">Create</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e9e6f7]/40 hover:text-[#ff67ad] transition-all active:scale-90 duration-200 cursor-pointer">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide">History</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e9e6f7]/40 hover:text-[#ff67ad] transition-all active:scale-90 duration-200 cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide">Settings</span>
+</div>
+</nav>
+<!-- Floating Background Decorative Elements -->
+<div class="fixed top-1/4 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-[120px] -z-10"></div>
+<div class="fixed bottom-0 left-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[150px] -z-10"></div>
+</body></html>
+
+<!-- Create Song -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Songbit - Generating Your Sound</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#a67aff",
+              "outline-variant": "#474754",
+              "tertiary-fixed-dim": "#f77c9e",
+              "error-container": "#a70138",
+              "on-surface-variant": "#aba9b9",
+              "surface": "#0d0d18",
+              "surface-tint": "#bd9dff",
+              "on-primary-container": "#2e006c",
+              "on-background": "#e9e6f7",
+              "tertiary-dim": "#f17799",
+              "error-dim": "#d73357",
+              "on-error-container": "#ffb2b9",
+              "error": "#ff6e84",
+              "on-tertiary-fixed": "#380016",
+              "on-secondary": "#460027",
+              "primary-dim": "#8a4cfc",
+              "on-primary-fixed": "#000000",
+              "on-tertiary": "#6a0a31",
+              "secondary-fixed-dim": "#ffaccb",
+              "surface-bright": "#2b2a3c",
+              "primary-fixed": "#b28cff",
+              "on-secondary-container": "#ffe5ec",
+              "on-secondary-fixed-variant": "#9e005e",
+              "tertiary-container": "#fe81a4",
+              "tertiary": "#ff97b2",
+              "surface-container": "#181826",
+              "secondary-dim": "#ff67ad",
+              "on-secondary-fixed": "#6b003e",
+              "surface-container-low": "#12121e",
+              "tertiary-fixed": "#ff8eac",
+              "surface-variant": "#242434",
+              "on-tertiary-fixed-variant": "#711036",
+              "secondary-container": "#aa0266",
+              "inverse-surface": "#fcf8ff",
+              "on-primary": "#3c0089",
+              "surface-dim": "#0d0d18",
+              "surface-container-lowest": "#000000",
+              "inverse-primary": "#742fe5",
+              "primary-container": "#b28cff",
+              "outline": "#757482",
+              "surface-container-highest": "#242434",
+              "secondary-fixed": "#ffc1d6",
+              "on-surface": "#e9e6f7",
+              "on-error": "#490013",
+              "inverse-on-surface": "#555461",
+              "surface-container-high": "#1e1e2d",
+              "on-primary-fixed-variant": "#390083",
+              "background": "#0d0d18",
+              "on-tertiary-container": "#5a0027",
+              "primary": "#bd9dff",
+              "secondary": "#ff67ad"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bokeh-overlay {
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(189, 157, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(255, 103, 173, 0.15) 0%, transparent 40%);
+        }
+        .blur-20px { backdrop-filter: blur(20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 min-h-screen overflow-hidden">
+<!-- Atmospheric Background -->
+<div class="fixed inset-0 z-0 bg-surface">
+<div class="absolute inset-0 bokeh-overlay"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full opacity-20" style="background-image: radial-gradient(circle, #181826 1px, transparent 1px); background-size: 40px 40px;"></div>
+</div>
+<!-- Top Navigation Anchor (Shared Component) -->
+<header class="bg-[#12121e]/60 backdrop-blur-xl fixed top-0 w-full z-50 bg-gradient-to-b from-[#bd9dff]/10 to-transparent shadow-[0_0_20px_rgba(189,157,255,0.1)] flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#bd9dff]" style="font-size: 28px;">graphic_eq</span>
+<h1 class="font-['Space_Grotesk'] font-bold tracking-tight text-xl font-black text-[#e9e6f7] tracking-tighter">Songbit</h1>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-[#e9e6f7]/60 font-medium text-sm">Credits: 20</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="relative z-10 flex flex-col items-center justify-center min-h-screen px-6 pt-16 pb-24">
+<!-- Central Animated Core -->
+<div class="relative mb-16">
+<!-- Glow Rings -->
+<div class="absolute inset-0 scale-150 blur-3xl bg-primary/20 rounded-full"></div>
+<div class="absolute inset-0 scale-110 blur-xl bg-secondary/10 rounded-full animate-pulse"></div>
+<!-- Spinning Visualizer Core -->
+<div class="relative w-64 h-64 rounded-full border border-primary/20 flex items-center justify-center bg-surface-container/40 backdrop-blur-xl">
+<!-- SVG Sound Waves Representation -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-48 h-48 border-[3px] border-dashed border-primary/40 rounded-full animate-[spin_10s_linear_infinite]"></div>
+<div class="absolute w-36 h-36 border border-secondary/30 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-7xl text-primary drop-shadow-[0_0_15px_rgba(189,157,255,0.6)]" style="font-variation-settings: 'FILL' 1;">music_note</span>
+<div class="mt-4 font-headline font-bold text-2xl tracking-widest text-on-surface">
+                        00:14 <span class="text-on-surface-variant font-light text-lg">/ 01:00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Progress Steps -->
+<div class="w-full max-w-md space-y-4">
+<!-- Step 1: Complete -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-high/40 border border-primary/10 transition-all">
+<div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'wght' 600;">check</span>
+</div>
+<div class="flex-1">
+<p class="font-headline font-bold text-[#e9e6f7]">Analyzing lyrics</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-wider">Semantic extraction complete</p>
+</div>
+</div>
+<!-- Step 2: Active -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-primary/5 border border-primary/30 shadow-[0_0_20px_rgba(189,157,255,0.1)] transition-all">
+<div class="relative">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center animate-pulse">
+<span class="material-symbols-outlined text-on-primary text-xl" style="font-variation-settings: 'FILL' 1;">piano</span>
+</div>
+<div class="absolute inset-0 bg-primary/40 blur-lg rounded-full"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<p class="font-headline font-bold text-primary">Composing melody</p>
+<span class="text-[10px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/20">IN PROGRESS</span>
+</div>
+<!-- Mini Progress Bar -->
+<div class="w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary w-2/3"></div>
+</div>
+</div>
+</div>
+<!-- Step 3: Pending -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-transparent border border-outline-variant/30 opacity-50 grayscale transition-all">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">mic</span>
+</div>
+<div class="flex-1">
+<p class="font-headline font-semibold text-on-surface-variant">Generating vocals</p>
+</div>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-transparent border border-outline-variant/30 opacity-50 grayscale transition-all">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">equalizer</span>
+</div>
+<div class="flex-1">
+<p class="font-headline font-semibold text-on-surface-variant">Mixing</p>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="mt-12 w-full max-w-md text-center">
+<p class="text-sm text-on-surface-variant/60 mb-6 italic">Our AI maestro is layering your unique sonic signature...</p>
+<button class="group relative px-8 py-3 rounded-full font-headline font-bold text-sm tracking-widest text-[#e9e6f7]/60 hover:text-error transition-all duration-300 active:scale-95">
+<span class="relative z-10 uppercase">Cancel Generation</span>
+<div class="absolute inset-0 bg-error/0 group-hover:bg-error/10 rounded-full transition-all border border-transparent group-hover:border-error/20"></div>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Shared Component) -->
+<nav class="bg-[#181826]/60 backdrop-blur-20px fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-safe z-50 border-t border-[#bd9dff]/15 shadow-[0_-4px_24px_rgba(138,76,252,0.15)] rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-[#bd9dff] drop-shadow-[0_0_8px_rgba(189,157,255,0.8)] active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide">Create</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e9e6f7]/40 hover:text-[#ff67ad] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e9e6f7]/40 hover:text-[#ff67ad] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide">Settings</span>
+</a>
+</nav>
+<!-- Background Decoration Image -->
+<div class="fixed top-0 right-0 w-1/3 h-1/2 opacity-10 pointer-events-none -z-10 blur-3xl">
+<img class="w-full h-full object-cover" data-alt="abstract flowing liquid metal texture with purple and cyan iridescent highlights reflecting studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSLZcQwupW_5yLPNlJsZvxntr34IvtOOfRPQTFV-G5Kr6FZ5BhWluPsZgSfF3nuFKunYZf2hroztEPtP_7Vaf0kIg5EMoHeLJaBdQFqgmAsjdKD2MVwkNT6Tbi0YXMSFjMS4xH-19-pxlPg1A6I_bzZjuVu1eddiTzoqtVTLKeSUVyLaQXDHCJLVD0vpvjOr3yr_y5qtDxjmM3yw8uYcX7Eb2zAZ3exXhSN1PCURG3-k5rB-zLQWBbAJBnc4ngAPdhFn8Ky5xtkTja"/>
+</div>
+</body></html>
+
+<!-- Generating... -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#a67aff",
+              "outline-variant": "#474754",
+              "tertiary-fixed-dim": "#f77c9e",
+              "error-container": "#a70138",
+              "on-surface-variant": "#aba9b9",
+              "surface": "#0d0d18",
+              "surface-tint": "#bd9dff",
+              "on-primary-container": "#2e006c",
+              "on-background": "#e9e6f7",
+              "tertiary-dim": "#f17799",
+              "error-dim": "#d73357",
+              "on-error-container": "#ffb2b9",
+              "error": "#ff6e84",
+              "on-tertiary-fixed": "#380016",
+              "on-secondary": "#460027",
+              "primary-dim": "#8a4cfc",
+              "on-primary-fixed": "#000000",
+              "on-tertiary": "#6a0a31",
+              "secondary-fixed-dim": "#ffaccb",
+              "surface-bright": "#2b2a3c",
+              "primary-fixed": "#b28cff",
+              "on-secondary-container": "#ffe5ec",
+              "on-secondary-fixed-variant": "#9e005e",
+              "tertiary-container": "#fe81a4",
+              "tertiary": "#ff97b2",
+              "surface-container": "#181826",
+              "secondary-dim": "#ff67ad",
+              "on-secondary-fixed": "#6b003e",
+              "surface-container-low": "#12121e",
+              "tertiary-fixed": "#ff8eac",
+              "surface-variant": "#242434",
+              "on-tertiary-fixed-variant": "#711036",
+              "secondary-container": "#aa0266",
+              "inverse-surface": "#fcf8ff",
+              "on-primary": "#3c0089",
+              "surface-dim": "#0d0d18",
+              "surface-container-lowest": "#000000",
+              "inverse-primary": "#742fe5",
+              "primary-container": "#b28cff",
+              "outline": "#757482",
+              "surface-container-highest": "#242434",
+              "secondary-fixed": "#ffc1d6",
+              "on-surface": "#e9e6f7",
+              "on-error": "#490013",
+              "inverse-on-surface": "#555461",
+              "surface-container-high": "#1e1e2d",
+              "on-primary-fixed-variant": "#390083",
+              "background": "#0d0d18",
+              "on-tertiary-container": "#5a0027",
+              "primary": "#bd9dff",
+              "secondary": "#ff67ad"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(24, 24, 38, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .waveform-bar {
+            background: linear-gradient(to top, #ff67ad, #bd9dff);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(189, 157, 255, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#12121e]/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full shadow-[0_0_20px_rgba(189,157,255,0.1)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#bd9dff]" data-icon="graphic_eq">graphic_eq</span>
+<span class="text-xl font-black text-[#e9e6f7] tracking-tighter font-headline">Songbit</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#e9e6f7]/60 font-headline font-bold tracking-tight hover:text-[#ff67ad] transition-colors duration-300 active:scale-95 transition-transform">
+                Credits: 20
+            </button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+<!-- Left Column: Album Art & Visualization -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Futuristic Album Art -->
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary-dim to-secondary-dim rounded-2xl blur opacity-25 group-hover:opacity-40 transition duration-1000"></div>
+<div class="relative aspect-square overflow-hidden rounded-2xl bg-surface-container-high border border-outline-variant/20 shadow-2xl">
+<img alt="Album Art" class="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-700" data-alt="futuristic digital art portrait with neon geometric shapes and violet ambient lighting, 3d render cyberpunk aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqRgC8oGEbbA0aqxu1BGfPS38oOARyqUm50zESnybUgFOEQK2H3M3BOysiNaGB3-DsUrU3NiZcJEWKvbyDyxK5dfx1T6XZgOCaMHq_9MrWG33cKYsU6k6A4CuE-aM9lIHs8hqGVR0e6vsrshgwofKbZakQNiR-tanGMmWL6EcID_ZYVs3fUQ_B-KEsBweHx6uFMEtVk_aFDEn1O9_G-43QWjzgA5yf1d8sCxrskfCU-Sh8B4mcCWXw_DESCkCge5LvPy0KMC9__vd-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest/80 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="px-3 py-1 rounded-full bg-primary/20 text-primary-fixed border border-primary/30 text-xs font-headline font-bold tracking-widest uppercase">AI Generated</span>
+</div>
+</div>
+</div>
+<!-- Waveform Visualization -->
+<div class="p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10">
+<div class="flex items-end justify-between h-24 gap-1">
+<div class="waveform-bar w-1.5 h-[20%] rounded-full opacity-40"></div>
+<div class="waveform-bar w-1.5 h-[40%] rounded-full opacity-50"></div>
+<div class="waveform-bar w-1.5 h-[70%] rounded-full opacity-60"></div>
+<div class="waveform-bar w-1.5 h-[90%] rounded-full"></div>
+<div class="waveform-bar w-1.5 h-[60%] rounded-full opacity-80"></div>
+<div class="waveform-bar w-1.5 h-[30%] rounded-full opacity-40"></div>
+<div class="waveform-bar w-1.5 h-[50%] rounded-full opacity-60"></div>
+<div class="waveform-bar w-1.5 h-[100%] rounded-full shadow-[0_0_15px_rgba(255,103,173,0.5)]"></div>
+<div class="waveform-bar w-1.5 h-[80%] rounded-full opacity-80"></div>
+<div class="waveform-bar w-1.5 h-[40%] rounded-full opacity-50"></div>
+<div class="waveform-bar w-1.5 h-[60%] rounded-full opacity-60"></div>
+<div class="waveform-bar w-1.5 h-[20%] rounded-full opacity-40"></div>
+<div class="waveform-bar w-1.5 h-[50%] rounded-full opacity-60"></div>
+<div class="waveform-bar w-1.5 h-[90%] rounded-full"></div>
+<div class="waveform-bar w-1.5 h-[70%] rounded-full opacity-80"></div>
+<div class="waveform-bar w-1.5 h-[30%] rounded-full opacity-40"></div>
+<div class="waveform-bar w-1.5 h-[40%] rounded-full opacity-50"></div>
+<div class="waveform-bar w-1.5 h-[60%] rounded-full opacity-60"></div>
+</div>
+</div>
+</div>
+<!-- Right Column: Content & Controls -->
+<div class="lg:col-span-7 flex flex-col gap-8">
+<header class="space-y-2">
+<h1 class="text-4xl md:text-5xl font-black font-headline tracking-tighter text-on-background">Neon Genesis</h1>
+<p class="text-primary font-body font-medium tracking-wide">Produced by Songbit AI • Synthwave Core</p>
+</header>
+<!-- Lyrics Area -->
+<div class="flex-grow glass-panel rounded-2xl border border-outline-variant/15 p-8 max-h-[400px] flex flex-col">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline font-bold text-lg tracking-tight">Lyrics</h3>
+<span class="material-symbols-outlined text-outline" data-icon="lyrics">lyrics</span>
+</div>
+<div class="overflow-y-auto custom-scrollbar space-y-6 text-xl md:text-2xl font-body font-light leading-relaxed">
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">Through the grid of electric dreams</p>
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">Digital heartbeats start to beat</p>
+<p class="text-on-background font-bold drop-shadow-[0_0_8px_rgba(189,157,255,0.4)]">A pulse within the sonic stream</p>
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">Walking on the neon street</p>
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">Synthetic voices calling home</p>
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">Lost within the chrome and light</p>
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">Where the lonely spirits roam</p>
+<p class="text-on-surface/40 hover:text-on-surface transition-colors">In the center of the night</p>
+</div>
+</div>
+<!-- Playback Controls Container -->
+<div class="glass-panel rounded-2xl p-6 border border-outline-variant/10 shadow-xl space-y-6">
+<!-- Seek Bar -->
+<div class="space-y-2">
+<div class="relative h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="absolute left-0 top-0 h-full w-1/3 bg-gradient-to-r from-primary to-secondary rounded-full shadow-[0_0_10px_rgba(189,157,255,0.5)]"></div>
+</div>
+<div class="flex justify-between text-xs font-headline font-bold text-outline uppercase tracking-widest">
+<span>1:04</span>
+<span>3:12</span>
+</div>
+</div>
+<!-- Control Buttons -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-6">
+<button class="text-on-surface/60 hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-3xl" data-icon="skip_previous">skip_previous</span>
+</button>
+<button class="w-16 h-16 rounded-full bg-gradient-to-br from-primary-dim to-secondary-dim flex items-center justify-center text-on-primary-fixed shadow-[0_0_25px_rgba(138,76,252,0.4)] hover:shadow-[0_0_35px_rgba(255,103,173,0.5)] transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-4xl leading-none" data-icon="pause" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+<button class="text-on-surface/60 hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-3xl" data-icon="skip_next">skip_next</span>
+</button>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center border border-outline-variant/20 hover:border-primary/50 text-on-surface/80 hover:text-primary transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+<button class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center border border-outline-variant/20 hover:border-secondary/50 text-on-surface/80 hover:text-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="flex-1 h-14 rounded-xl bg-gradient-to-r from-primary-dim to-secondary-dim font-headline font-black text-on-primary text-lg tracking-tight shadow-[0_4px_24px_rgba(138,76,252,0.3)] hover:brightness-110 active:scale-[0.98] transition-all">
+                    Create Another
+                </button>
+<button class="flex-1 h-14 rounded-xl bg-surface-container border border-outline-variant/30 font-headline font-bold text-on-surface text-lg tracking-tight hover:bg-surface-variant active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+                    Share Song
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-[#181826]/60 backdrop-blur-20px flex justify-around items-center px-4 pb-safe z-50 rounded-t-2xl border-t border-[#bd9dff]/15 shadow-[0_-4px_24px_rgba(138,76,252,0.15)]">
+<a class="flex flex-col items-center justify-center text-[#e9e6f7]/40 font-['Manrope'] text-[10px] font-medium tracking-wide hover:text-[#ff67ad] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="add_circle">add_circle</span>
+<span>Create</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#bd9dff] drop-shadow-[0_0_8px_rgba(189,157,255,0.8)] font-['Manrope'] text-[10px] font-medium tracking-wide" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="history">history</span>
+<span>History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e9e6f7]/40 font-['Manrope'] text-[10px] font-medium tracking-wide hover:text-[#ff67ad] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<!-- FAB for Creation Context (Hidden on this result screen per rules) -->
+</body></html>

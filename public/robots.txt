@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://songbit.lightonpluslab.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Allow search engines to crawl API documentation
+Allow: /api/og
+
+# Disallow admin or sensitive areas (if any)
+# Disallow: /admin/

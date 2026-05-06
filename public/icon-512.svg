@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="40%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <!-- 겹음표 (♫) 크게 -->
+  <ellipse cx="160" cy="355" rx="58" ry="42" fill="white" transform="rotate(-15, 160, 355)"/>
+  <rect x="210" y="115" width="24" height="240" rx="12" fill="white"/>
+  <ellipse cx="315" cy="325" rx="58" ry="42" fill="white" transform="rotate(-15, 315, 325)"/>
+  <rect x="365" y="85" width="24" height="240" rx="12" fill="white"/>
+  <rect x="210" y="85" width="179" height="24" rx="12" fill="white"/>
+  <!-- 장식 -->
+  <circle cx="420" cy="140" r="10" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="120" cy="110" r="8" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="430" cy="390" r="7" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="90" cy="280" r="6" fill="rgba(255,255,255,0.2)"/>
+</svg>
